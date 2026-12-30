@@ -4,6 +4,6 @@ We make free software instruments inspired by hardware. Patrons vote on what we 
 
 ## Blood ORNG
 
-Our own open source framework for making VST3 audio plug-ins in the [Blood](https://github.com/anomalyco/blood) language, on Mac and Linux. One command builds a working effect, and an offline host checks that its settings come back.
+Our own open source framework for making VST3 audio plug-ins in the [Blood](https://github.com/anomalyco/blood) language, on Mac, Windows and Linux. One command builds a working effect, and an offline host checks that its settings come back.
 
 [Turn the knobs in your browser](https://bloodorng.com) · [Get the code](https://github.com/JalopyMusic/blood-orng) · [Report a problem or ask](https://github.com/JalopyMusic/blood-orng/issues)
